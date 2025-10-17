@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Múltiplos en Equilibrio</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #4da3ff, #002e99);
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><text x="10" y="40" fill="white" font-size="30">+</text><text x="80" y="100" fill="white" font-size="30">×</text><text x="50" y="160" fill="white" font-size="30">÷</text><text x="130" y="60" fill="white" font-size="30">=</text></svg>');
+    background-repeat: repeat;
+    color: white;
+  }
+  header {
+    text-align: center;
+    background-color: #004aad;
+    padding: 20px;
+    color: #fff;
+  }
+  h1 {
+    font-size: 2.5em;
+    text-shadow: 2px 2px #000;
+  }
+  nav {
+    text-align: center;
+    background-color: #ffcc00;
+    padding: 15px;
+  }
+  nav button {
+    margin: 5px;
+    background: #0066ff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  nav button:hover {
+    background: #3385ff;
+    transform: scale(1.1);
+  }
+  section {
+    display: none;
+    padding: 25px;
+    animation: fadeIn 0.6s;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  .active {
+    display: block;
+  }
+  .contenedor {
+    max-width: 950px;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 20px;
+  }
+  img.jenga {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.5);
+  }
+  .mimo {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 150px;
+    text-align: center;
+    z-index: 100;
+  }
+  .mimo img {
+    width: 120px;
+  }
+  .mimo p {
+    background: #fff;
+    color: #000;
+    border-radius: 10px;
+    padding: 6px;
+    font-size: 0.8em;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎲 Múltiplos en Equilibrio 🎲</h1>
+  <p>Aprender el MCM nunca fue tan divertido como mantener el equilibrio en un Jenga</p>
+</header>
+
+<nav>
+  <button onclick="mostrar('quees')">¿Qué es?</button>
+  <button onclick="mostrar('integrantes')">Integrantes</button>
+  <button onclick="mostrar('nivel')">Nivel Educativo</button>
+  <button onclick="mostrar('pensamiento')">Pensamiento Matemático</button>
+  <button onclick="mostrar('objetivos')">Objetivos</button>
+  <button onclick="mostrar('estructura')">Estructura Física</button>
+  <button onclick="mostrar('manual')">Manual</button>
+</nav>
+
+<div class="contenedor">
+
+<section id="quees" class="active">
+  <h2>¿Qué es "Múltiplos en Equilibrio"?</h2>
+  <p>El juego combina dos ideas centrales: el tema matemático de los múltiplos y el equilibrio del Jenga. Representa una forma divertida de fortalecer el aprendizaje del Mínimo Común Múltiplo (MCM).</p>
+  <p>“El equilibrio” simboliza la dinámica del juego: retirar y colocar bloques sin que la torre caiga. Así, aprender y jugar se unen para crear una experiencia educativa entretenida y significativa.</p>
+</section>
+
+<section id="integrantes">
+  <h2>Integrantes</h2>
+  <ul>
+    <li>Helen Saray Zuluaga Rodrígues</li>
+    <li>Angie Katherine Navarro Marín</li>
+    <li>Gabriela Alejo Blanco</li>
+    <li>Cristhian Adrián Montañez Tabares</li>
+  </ul>
+</section>
+
+<section id="nivel">
+  <h2>Nivel Educativo</h2>
+  <p>El JENGA DEL MCM está dirigido a estudiantes de sexto y séptimo grado, con el propósito de fortalecer el aprendizaje del Mínimo Común Múltiplo (MCM) de forma práctica, divertida e interactiva.</p>
+  <p>A través del juego, los estudiantes desarrollan habilidades para identificar múltiplos, calcular el MCM y reforzar sus conocimientos fundamentales. Se promueve la participación, el trabajo en equipo y el pensamiento lógico.</p>
+</section>
+
+<section id="pensamiento">
+  <h2>Pensamiento Matemático</h2>
+  <p>Los tipos de pensamiento matemático que se trabajan con el juego son:</p>
+  <ul>
+    <li><strong>Pensamiento Numérico:</strong> Se calculan múltiplos y el MCM, razonando sobre los números naturales y sus relaciones.</li>
+    <li><strong>Pensamiento Variacional:</strong> Se identifican patrones y regularidades al buscar el MCM de dos números.</li>
+    <li><strong>Pensamiento Aleatorio:</strong> Las tarjetas se eligen al azar, introduciendo el concepto de probabilidad simple.</li>
+  </ul>
+</section>
+
+<section id="objetivos">
+  <h2>Objetivos</h2>
+  <p><strong>Objetivo general:</strong> Favorecer el aprendizaje del MCM mediante una dinámica lúdica que combine cálculo, estrategia y concentración.</p>
+  <p><strong>Objetivos específicos:</strong></p>
+  <ul>
+    <li>Diseñar actividades lúdicas basadas en el cálculo del MCM.</li>
+    <li>Promover habilidades de razonamiento lógico y resolución de problemas.</li>
+    <li>Fomentar la colaboración, comunicación y aprendizaje significativo en equipo.</li>
+  </ul>
+</section>
+
+<section id="estructura">
+  <h2>Estructura Física</h2>
+  <p>El juego “Múltiplos en Equilibrio” incluye:</p>
+  <ul>
+    <li>54 piezas de madera numeradas con resultados de MCM.</li>
+    <li>Tarjetas laminadas con problemas matemáticos.</li>
+    <li>Manual de instrucciones con las reglas.</li>
+    <li>Una caja grande para almacenar todo el material.</li>
+  </ul>
+  <img class="jenga" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAACaCAYAAACM1JQWAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA...==" alt="Jenga educativo">
+</section>
+
+<section id="manual">
+  <h2>Manual de Instrucciones y Reglas</h2>
+  <ol>
+    <li>Armar la torre de Jenga.</li>
+    <li>Antes de sacar un bloque, tomar una carta con un problema.</li>
+    <li>Calcular el MCM de los números de la carta.</li>
+    <li>Buscar el bloque con ese número y retirarlo cuidadosamente.</li>
+    <li>El equipo con más aciertos gana cuando la torre se cae.</li>
+  </ol>
+  <img class="jenga" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAACaCAYAAACM1JQWAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA...==" alt="Jenga educativo">
+</section>
+
+</div>
+
+<div class="mimo">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAACYCAYAAADLrcL5AAAACXBIWXMAAAsTAAALEwEAmpwYAAAA...==" alt="Mimo el ratón matemático">
+  <p>🐭 ¡Soy Mimo! Recuerda mantener el equilibrio y calcular bien los múltiplos.</p>
+</div>
+
+<script>
+  function mostrar(id) {
+    const secciones = document.querySelectorAll('section');
+    secciones.forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
